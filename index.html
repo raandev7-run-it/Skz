@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Stray Kids</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">STRAY<span class="red">KIDS</span></a>
+    <div class="navbar-right">
+      <button id="theme-btn" class="theme-btn" onclick="toggleTheme()">☀️</button>
+      <button class="menubtn" onclick="toggleMenu()">☰</button>
+    </div>
+  </nav>
+
+  <!-- OVERLAY -->
+  <div id="overlay" class="overlay">
+    <nav class="overlay-menu">
+      <a href="index.html">home</a>
+      <a href="about.html">members</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero hero-home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-brandline">
+          <img src="https://raw.githubusercontent.com/ranidkman/Mimo-/e30772a35f46ae5c1f37acd1f24ee85096c3e9fe/%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D8%B3%D9%85246_20251224234202.png" class="logo-skz" alt="Stray Kids logo"/>
+          <p class="hero-sub">SINCE 2017 <span aria-hidden="true">/</span> JYP ENTERTAINMENT</p>
+        </div>
+        <p class="hero-overline">WELCOME TO THE STRAY KIDS UNIVERSE</p>
+        <h1 id="hero-title">STRAY <span class="red">KIDS</span><span class="hero-period">.</span></h1>
+        <p class="hero-desc">Eight voices. One fearless sound. Step into the music, meet every member, and find your favorite moments.</p>
+        <div class="hero-actions">
+          <a class="hero-primary-link" href="about.html">MEET THE MEMBERS <span aria-hidden="true">↗</span></a>
+          <a class="hero-secondary-link" href="#albums-title">EXPLORE THE ALBUMS</a>
+        </div>
+        <p class="hero-stay-note"><span></span> FOR EVERY STAY, EVERYWHERE</p>
+      </div>
+      <div class="hero-art" aria-label="Stray Kids album artwork">
+        <div class="hero-orbit hero-orbit--one"></div>
+        <div class="hero-orbit hero-orbit--two"></div>
+        <div class="hero-art-frame">
+          <img src="attached_assets/0_1000063762_1788526201019.jpg" alt="Stray Kids members on the KARMA album cover"/>
+          <span class="hero-art-stamp">NO<br>LIMITS</span>
+        </div>
+        <span class="hero-art-caption">STAY<br>TUNED <span>✳</span></span>
+        <span class="hero-art-index">SKZ&nbsp; · &nbsp;008</span>
+      </div>
+    </section>
+
+  <!-- TMI CARDS -->
+  <div class="tmi-grid">
+    <div class="tmi-card">
+      <span class="tmi-num">2017</span>
+      <div class="tmi-title">Debut Year</div>
+      <div class="tmi-desc">Formed under JYP Entertainment</div>
+    </div>
+    <div class="tmi-card">
+      <span class="tmi-num">8</span>
+      <div class="tmi-title">Members</div>
+      <div class="tmi-desc">Eight self-producing members who write and compose</div>
+    </div>
+    <div class="tmi-card">
+      <span class="tmi-num">#1</span>
+      <div class="tmi-title">Billboard 200</div>
+      <div class="tmi-desc">Multiple consecutive chart-topping albums in the US</div>
+    </div>
+    <div class="tmi-card">
+      <span class="tmi-num">STAY</span>
+      <div class="tmi-title">Fandom</div>
+      <div class="tmi-desc">A massive global fanbase known as STAY</div>
+    </div>
+  </div>
+
+  <!-- MEMBERS MARQUEE -->
+  <div class="members-row-section">
+    <h2 class="section-title">Members</h2>
+    <p class="section-sub">Eight members · tap a photo for the full profile</p>
+    <div class="carousel-toolbar">
+      <span class="carousel-hint">DRAG OR USE THE ARROWS</span>
+      <div class="carousel-controls">
+        <button class="carousel-btn" type="button" data-carousel="members-carousel" data-direction="-1" aria-label="Scroll members backward">←</button>
+        <button class="carousel-btn" type="button" data-carousel="members-carousel" data-direction="1" aria-label="Scroll members forward">→</button>
+      </div>
+    </div>
+    <div id="members-carousel" class="marquee-wrapper" tabindex="0" aria-label="Stray Kids members carousel">
+      <div class="marquee-track">
+        <!-- set 1 -->
+        <a href="bang.html" class="member-bubble"><img src="./attached_assets/bang-chan-blond-tattoo.png" alt="Bang Chan"/><span>Bang Chan</span></a>
+        <a href="lee.html" class="member-bubble"><img src="./attached_assets/lee-know-phone-booth.png" alt="Lee Know"/><span>Lee Know</span></a>
+        <a href="seo.html" class="member-bubble"><img src="./attached_assets/side-looking-closeup.png" alt="Changbin"/><span>Changbin</span></a>
+        <a href="hyunjin.html" class="member-bubble"><img src="./attached_assets/hyunjin-flowers.png" alt="Hyunjin"/><span>Hyunjin</span></a>
+        <a href="han.html" class="member-bubble"><img src="./attached_assets/turquoise-leaning-portrait.png" alt="Han"/><span>Han</span></a>
+        <a href="felix.html" class="member-bubble"><img src="./attached_assets/felix-blond-bandana.png" alt="Felix"/><span>Felix</span></a>
+        <a href="mini.html" class="member-bubble"><img src="./attached_assets/face-stickers-portrait.png" alt="Seungmin"/><span>Seungmin</span></a>
+        <a href="i.n.html" class="member-bubble"><img src="./attached_assets/white-jersey-portrait.png" alt="I.N"/><span>I.N</span></a>
+        <!-- set 2 (duplicate for seamless loop) -->
+        <a href="bang.html" class="member-bubble"><img src="./attached_assets/bang-chan-blond-tattoo.png" alt="Bang Chan"/><span>Bang Chan</span></a>
+        <a href="lee.html" class="member-bubble"><img src="./attached_assets/lee-know-phone-booth.png" alt="Lee Know"/><span>Lee Know</span></a>
+        <a href="seo.html" class="member-bubble"><img src="./attached_assets/side-looking-closeup.png" alt="Changbin"/><span>Changbin</span></a>
+        <a href="hyunjin.html" class="member-bubble"><img src="./attached_assets/hyunjin-flowers.png" alt="Hyunjin"/><span>Hyunjin</span></a>
+        <a href="han.html" class="member-bubble"><img src="./attached_assets/turquoise-leaning-portrait.png" alt="Han"/><span>Han</span></a>
+        <a href="felix.html" class="member-bubble"><img src="./attached_assets/felix-blond-bandana.png" alt="Felix"/><span>Felix</span></a>
+        <a href="mini.html" class="member-bubble"><img src="./attached_assets/face-stickers-portrait.png" alt="Seungmin"/><span>Seungmin</span></a>
+        <a href="i.n.html" class="member-bubble"><img src="./attached_assets/white-jersey-portrait.png" alt="I.N"/><span>I.N</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MINI PHOTO-CARD GAME -->
+  <section class="stay-game-section" id="stays-memory" aria-labelledby="stay-game-title">
+    <div class="stay-game-heading">
+      <div>
+        <p class="eyebrow">PLAY YOUR NEXT FAVORITE</p>
+        <h2 id="stay-game-title" class="section-title">STAY MEMORY</h2>
+        <p class="section-sub">Flip the photo cards and find all eight matching members.</p>
+      </div>
+      <div class="game-stats" aria-label="Game progress">
+        <div class="game-stat">
+          <span class="game-stat-label">PAIRS</span>
+          <span class="game-stat-value" id="game-pairs">0 / 8</span>
+        </div>
+        <div class="game-stat">
+          <span class="game-stat-label">MOVES</span>
+          <span class="game-stat-value" id="game-moves">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stay-game-board">
+      <div class="stay-game-grid" id="stay-game-grid" role="group" aria-label="Photo matching game"></div>
+      <div class="stay-game-footer">
+        <p class="game-message" id="game-message" aria-live="polite">Your next favorite is one flip away.</p>
+        <button class="game-reset-btn" id="game-reset" type="button">SHUFFLE THE CARDS <span aria-hidden="true">↻</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALBUMS MARQUEE -->
+  <section class="albums-row-section" aria-labelledby="albums-title">
+    <div class="albums-heading">
+      <div>
+        <p class="eyebrow">THE SOUNDTRACK OF STRAY KIDS</p>
+        <h2 id="albums-title" class="section-title">Albums</h2>
+        <p class="section-sub">From 2026 back to 2017 · tap a cover to find it on YouTube</p>
+      </div>
+      <span class="albums-count">FULL RELEASE HISTORY</span>
+    </div>
+
+    <div class="carousel-toolbar">
+      <span class="carousel-hint">DRAG OR USE THE ARROWS</span>
+      <div class="carousel-controls">
+        <button class="carousel-btn" type="button" data-carousel="albums-carousel" data-direction="-1" aria-label="Scroll albums backward">←</button>
+        <button class="carousel-btn" type="button" data-carousel="albums-carousel" data-direction="1" aria-label="Scroll albums forward">→</button>
+      </div>
+    </div>
+    <div id="albums-carousel" class="album-marquee-wrapper" tabindex="0" aria-label="Stray Kids album carousel">
+      <div class="album-marquee-track">
+        <div class="album-set">
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+This+and+That+2026" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/13_1000063748_1788526201226.jpg" alt="This &amp; That cover"><span class="album-year">2026</span></div>
+            <span class="album-name">THIS &amp; THAT</span><span class="album-type">single</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+SKZ-REPLAY+2026+Pt.1" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/1_1000063761_1788526201038.jpg" alt="SKZ-REPLAY 2026 Pt.1 cover"><span class="album-year">2026</span></div>
+            <span class="album-name">SKZ-REPLAY 2026 Pt.1</span><span class="album-type">special album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+DO+IT+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/18_1000063743_1788526201288.jpg" alt="DO IT cover"><span class="album-year">2025</span></div>
+            <span class="album-name">DO IT</span><span class="album-type">album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+KARMA+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/0_1000063762_1788526201019.jpg" alt="KARMA cover"><span class="album-year">2025</span></div>
+            <span class="album-name">KARMA</span><span class="album-type">album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+Hollow+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">HOLLOW</span><span class="album-year">2025</span></div>
+            <span class="album-name">Hollow</span><span class="album-type">Japanese album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+Mixtape+dominATE" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">MIXTAPE<br>dominATE</span><span class="album-year">2025</span></div>
+            <span class="album-name">Mixtape : dominATE</span><span class="album-type">single album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+%E5%90%88+HOP+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/17_1000063744_1788526201276.jpg" alt="合 HOP cover"><span class="album-year">2024</span></div>
+            <span class="album-name">合 (HOP)</span><span class="album-type">special album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+GIANT+Japanese+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/6_1000063756_1788526201120.jpg" alt="GIANT cover"><span class="album-year">2024</span></div>
+            <span class="album-name">GIANT</span><span class="album-type">Japanese album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+ATE+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">ATE</span><span class="album-year">2024</span></div>
+            <span class="album-name">ATE</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+ROCK-STAR+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">樂-STAR</span><span class="album-year">2023</span></div>
+            <span class="album-name">樂-STAR</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+Social+Path+Super+Bowl+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">SOCIAL<br>PATH</span><span class="album-year">2023</span></div>
+            <span class="album-name">Social Path</span><span class="album-type">Japanese EP</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+5-STAR+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">★★★★★</span><span class="album-year">2023</span></div>
+            <span class="album-name">5-STAR</span><span class="album-type">album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+THE+SOUND+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/2_1000063760_1788526201058.jpg" alt="THE SOUND cover"><span class="album-year">2023</span></div>
+            <span class="album-name">THE SOUND</span><span class="album-type">Japanese album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+JUMP+single" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/5_1000063759_1788526201099.jpg" alt="JUMP cover"><span class="album-year">2023</span></div>
+            <span class="album-name">JUMP</span><span class="album-type">digital single</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+SKZ-REPLAY+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/19_1000063742_1788526201303.jpg" alt="SKZ-REPLAY cover"><span class="album-year">2022</span></div>
+            <span class="album-name">SKZ-REPLAY</span><span class="album-type">special album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+MAXIDENT+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/14_1000063745_1788526201238.jpg" alt="MAXIDENT cover"><span class="album-year">2022</span></div>
+            <span class="album-name">MAXIDENT</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+Mixtape+Time+Out" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/10_1000063753_1788526201185.jpg" alt="Mixtape Time Out cover"><span class="album-year">2022</span></div>
+            <span class="album-name">Mixtape : Time Out</span><span class="album-type">single</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+CIRCUS+Japanese+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">CIRCUS</span><span class="album-year">2022</span></div>
+            <span class="album-name">CIRCUS</span><span class="album-type">Japanese mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+ODDINARY+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/16_1000063747_1788526201265.jpg" alt="ODDINARY cover"><span class="album-year">2022</span></div>
+            <span class="album-name">ODDINARY</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+Christmas+EveL+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">CHRISTMAS<br>EveL</span><span class="album-year">2021</span></div>
+            <span class="album-name">Christmas EveL</span><span class="album-type">special single album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+NOEASY+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/15_1000063746_1788526201251.jpg" alt="NOEASY cover"><span class="album-year">2021</span></div>
+            <span class="album-name">NOEASY</span><span class="album-type">album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+Mixtape+OH" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">애</span><span class="album-year">2021</span></div>
+            <span class="album-name">Mixtape : 애</span><span class="album-type">digital single</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+ALL+IN+Korean+Ver" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/13_1000063748_1788526201226.jpg" alt="ALL IN cover"><span class="album-year">2020</span></div>
+            <span class="album-name">ALL IN</span><span class="album-type">Japanese album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+IN+LIFE+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/20_1000063741_1788526201315.jpg" alt="IN LIFE cover"><span class="album-year">2020</span></div>
+            <span class="album-name">IN LIFE</span><span class="album-type">repackage album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+GO+LIVE+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/9_1000063751_1788526201169.jpg" alt="GO LIVE cover"><span class="album-year">2020</span></div>
+            <span class="album-name">GO LIVE</span><span class="album-type">album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+SKZ2020+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/3_1000063757_1788526201073.jpg" alt="SKZ2020 cover"><span class="album-year">2020</span></div>
+            <span class="album-name">SKZ2020</span><span class="album-type">Japanese compilation</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+Cl%C3%A9+2+Yellow+Wood" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">YELLOW<br>WOOD</span><span class="album-year">2019</span></div>
+            <span class="album-name">Clé 2 : Yellow Wood</span><span class="album-type">special album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+Cl%C3%A9+Levanter+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/7_1000063755_1788526201137.jpg" alt="Clé Levanter cover"><span class="album-year">2019</span></div>
+            <span class="album-name">Clé : LEVANTER</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+Cl%C3%A9+1+MIROH+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/8_1000063754_1788526201154.jpg" alt="Clé 1 MIROH cover"><span class="album-year">2019</span></div>
+            <span class="album-name">Clé 1 : MIROH</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+I+am+YOU+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">I AM<br>YOU</span><span class="album-year">2018</span></div>
+            <span class="album-name">I am YOU</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card album-card--missing" href="https://www.youtube.com/results?search_query=Stray+Kids+I+am+WHO+album" target="_blank" rel="noopener">
+            <div class="album-cover"><span class="album-fallback-title">I AM<br>WHO</span><span class="album-year">2018</span></div>
+            <span class="album-name">I am WHO</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+I+am+NOT+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/4_1000063758_1788526201085.jpg" alt="I am NOT cover"><span class="album-year">2018</span></div>
+            <span class="album-name">I am NOT</span><span class="album-type">mini album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+Mixtape+2018+album" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/12_1000063749_1788526201213.jpg" alt="Mixtape cover"><span class="album-year">2018</span></div>
+            <span class="album-name">Mixtape</span><span class="album-type">pre-debut album</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+          <a class="album-card" href="https://www.youtube.com/results?search_query=Stray+Kids+Hellevator" target="_blank" rel="noopener">
+            <div class="album-cover"><img src="attached_assets/11_1000063750_1788526201199.jpg" alt="Hellevator cover"><span class="album-year">2017</span></div>
+            <span class="album-name">Hellevator</span><span class="album-type">pre-debut single</span><span class="album-youtube">YouTube ↗</span>
+          </a>
+        </div>
+        <div class="album-set" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

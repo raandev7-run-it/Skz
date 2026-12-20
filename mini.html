@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Seungmin - Stray Kids</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">STRAY<span class="red">KIDS</span></a>
+    <div class="navbar-right">
+      <button id="theme-btn" class="theme-btn" onclick="toggleTheme()">☀️</button>
+      <button class="menubtn" onclick="toggleMenu()">☰</button>
+    </div>
+  </nav>
+  <div id="overlay" class="overlay">
+    <nav class="overlay-menu">
+      <a href="index.html">home</a>
+      <a href="about.html">members</a>
+    </nav>
+  </div>
+
+  <div class="member-page-hero" style="background-image: url('./attached_assets/face-stickers-portrait.png');">
+    <a href="about.html" class="back-btn">← Back to Members</a>
+    <div class="member-tag">VOCAL RACHA</div>
+    <h1 class="member-page-name">Seungmin</h1>
+    <p class="member-page-role">Main Vocalist</p>
+    <p class="member-page-roles-row">Vocalist · Maknae-line</p>
+  </div>
+
+  <div class="member-page-body">
+    <h3 class="section-heading">Personal Info</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <span class="info-icon">🧑</span>
+        <div class="info-label">Real Name</div>
+        <div class="info-val">Kim Seungmin (김승민)</div>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🎂</span>
+        <div class="info-label">Birthday</div>
+        <div class="info-val">September 22, 2000</div>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🧠</span>
+        <div class="info-label">MBTI Type</div>
+        <div class="info-val">ESFJ</div>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🌏</span>
+        <div class="info-label">Birthplace</div>
+        <div class="info-val">Seoul, South Korea</div>
+      </div>
+    </div>
+
+    <h3 class="section-heading">Fun Facts</h3>
+    <div class="fun-facts-grid">
+      <article class="fun-fact-card">
+        <span class="fun-fact-kicker">Puppy energy</span>
+        <p class="fun-fact-text">Fans often call Seungmin “Puppy” for his bright smile.</p>
+      </article>
+      <article class="fun-fact-card">
+        <span class="fun-fact-kicker">Vocalist</span>
+        <p class="fun-fact-text">He is known for his clear vocals and loves sharing song covers.</p>
+      </article>
+    </div>
+
+    <h3 class="section-heading">Solo Works</h3>
+    <div class="solo-list">
+      <div class="solo-card">
+        <div class="solo-card-top">
+          <div class="solo-icon">🎵</div>
+          <div class="solo-title">Waiting for You</div>
+        </div>
+        <div class="solo-links">
+          <a href="https://open.spotify.com/search/Waiting%20for%20You%20Seungmin" target="_blank" class="btn-spotify">♫ Spotify</a>
+          <a href="https://www.youtube.com/results?search_query=Seungmin+SKZ+Waiting+for+You" target="_blank" class="btn-youtube">▶ YouTube</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
